@@ -56,6 +56,48 @@ public class Empleado
     {
         return DateTime.Now.Year - fechaIngreso.Year;
     }
+ 
+    public int Edad()
+    {
+        return DateTime.Now.Year - fechaNacimiento.Year;
+    }
+
+    public double Jubilacion()
+    {
+        switch (cargo)
+        {
+            case Cargo.Auxiliar:
+                return 65 - Edad();
+            case Cargo.Administrativo:
+                return 65 - Edad();
+            case Cargo.Ingeniero:
+                return 65 - Edad();
+            case Cargo.Especialista:
+                return 65 - Edad();
+            case Cargo.Investigador:
+                return 65 - Edad();
+            default:
+                return 0;
+        }
+    }
+
+    public double ProximoAumento()
+    {
+        if (Antiguedad() < 2)
+        {
+            return sueldo * 1.05;
+        }
+        else if (Antiguedad() >= 2 && Antiguedad() < 5)
+        {
+            return sueldo * 1.10;
+        }
+        else
+        {
+            return sueldo * 1.15;
+        }
+    }
+
+
 }
 
 }
