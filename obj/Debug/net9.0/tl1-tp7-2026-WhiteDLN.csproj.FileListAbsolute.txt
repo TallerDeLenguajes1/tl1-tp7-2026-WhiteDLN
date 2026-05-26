@@ -1,0 +1,14 @@
+C:\Repos\tl1-tp7-2026-WhiteDLN\bin\Debug\net9.0\tl1-tp7-2026-WhiteDLN.exe
+C:\Repos\tl1-tp7-2026-WhiteDLN\bin\Debug\net9.0\tl1-tp7-2026-WhiteDLN.deps.json
+C:\Repos\tl1-tp7-2026-WhiteDLN\bin\Debug\net9.0\tl1-tp7-2026-WhiteDLN.runtimeconfig.json
+C:\Repos\tl1-tp7-2026-WhiteDLN\bin\Debug\net9.0\tl1-tp7-2026-WhiteDLN.dll
+C:\Repos\tl1-tp7-2026-WhiteDLN\bin\Debug\net9.0\tl1-tp7-2026-WhiteDLN.pdb
+C:\Repos\tl1-tp7-2026-WhiteDLN\obj\Debug\net9.0\tl1-tp7-2026-WhiteDLN.GeneratedMSBuildEditorConfig.editorconfig
+C:\Repos\tl1-tp7-2026-WhiteDLN\obj\Debug\net9.0\tl1-tp7-2026-WhiteDLN.AssemblyInfoInputs.cache
+C:\Repos\tl1-tp7-2026-WhiteDLN\obj\Debug\net9.0\tl1-tp7-2026-WhiteDLN.AssemblyInfo.cs
+C:\Repos\tl1-tp7-2026-WhiteDLN\obj\Debug\net9.0\tl1-tp7-2026-WhiteDLN.csproj.CoreCompileInputs.cache
+C:\Repos\tl1-tp7-2026-WhiteDLN\obj\Debug\net9.0\tl1-tp7-2026-WhiteDLN.dll
+C:\Repos\tl1-tp7-2026-WhiteDLN\obj\Debug\net9.0\refint\tl1-tp7-2026-WhiteDLN.dll
+C:\Repos\tl1-tp7-2026-WhiteDLN\obj\Debug\net9.0\tl1-tp7-2026-WhiteDLN.pdb
+C:\Repos\tl1-tp7-2026-WhiteDLN\obj\Debug\net9.0\tl1-tp7-2026-WhiteDLN.genruntimeconfig.cache
+C:\Repos\tl1-tp7-2026-WhiteDLN\obj\Debug\net9.0\ref\tl1-tp7-2026-WhiteDLN.dll
